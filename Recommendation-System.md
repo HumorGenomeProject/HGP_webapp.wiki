@@ -1,0 +1,1 @@
+We built a recommendation system based on the ratings provided by the user in conjunction with the categories of the given joke to get a new joke to display.
